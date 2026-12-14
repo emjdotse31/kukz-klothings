@@ -8,8 +8,8 @@
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
 <style>
 :root{
-  --bg: #faf8f5;
-  --surface: #ffffff;
+  --bg: #f4e6e0;
+  --surface: #f7ebe6;
   --ink: #18141f;
   --mut: #706b82;
   --acc: #b82354;
@@ -35,7 +35,7 @@ header{position:sticky;top:0;z-index:30;background:rgba(28,91,134,0.95);backdrop
 .logo{font-size:22px;font-weight:700;letter-spacing:-.5px}.logo b{color:var(--gold)}
 #cartBtn{background:var(--gold);color:var(--acc2);padding:8px 16px;border-radius:99px;font-size:13px;font-weight:800;display:flex;align-items:center;gap:6px;box-shadow:0 4px 14px rgba(223,155,27,0.3);transition:transform .2s,background .2s}
 #cartBtn:hover{transform:translateY(-1px);background:#f2a71d}
-.kente{height:6px;background:repeating-linear-gradient(90deg,var(--gold) 0 24px,var(--acc) 24px 42px,var(--leaf) 42px 66px,var(--acc2) 66px 84px,#fff 84px 92px,var(--acc2) 92px 110px)}
+.kente{height:6px;background:repeating-linear-gradient(90deg,var(--gold) 0 24px,var(--acc) 24px 42px,var(--leaf) 42px 66px,var(--acc2) 66px 84px,#f7ebe6 84px 92px,var(--acc2) 92px 110px)}
 
 /* Hero Section - compact */
 .hero{background:linear-gradient(135deg,var(--acc2) 0%, #2a7ba8 100%);color:#fff;padding:26px 20px 28px;position:relative;overflow:hidden;text-align:center}
@@ -103,17 +103,17 @@ header{position:sticky;top:0;z-index:30;background:rgba(28,91,134,0.95);backdrop
 
 /* Options & Form Controls */
 .opt{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 16px}
-.o{padding:7px 14px;border:2px solid var(--line);border-radius:99px;background:#fff;font-size:13px;font-weight:600;color:var(--mut);cursor:pointer;transition:all .2s}
+.o{padding:7px 14px;border:2px solid var(--line);border-radius:99px;background:#f7ebe6;font-size:13px;font-weight:600;color:var(--mut);cursor:pointer;transition:all .2s}
 .o.on{border-color:var(--acc2);background:var(--acc2);color:#fff}
 label{font-size:12px;font-weight:700;color:var(--mut);display:block;margin-bottom:4px}
 input,textarea{width:100%;padding:10px 14px;border:2px solid var(--line);border-radius:10px;font:inherit;background:var(--bg);margin-bottom:14px;color:var(--ink);transition:border-color .2s}
-input:focus,textarea:focus{border-color:var(--acc2);outline:0;background:#fff}
+input:focus,textarea:focus{border-color:var(--acc2);outline:0;background:#f7ebe6}
 
 .row{display:flex;gap:12px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}
 .row .sw{width:50px;height:62px;border-radius:8px;flex:none;background-size:cover;background-position:center}
 .row .t{flex:1;font-size:13px}
 .q{display:flex;align-items:center;gap:8px}
-.q button{width:28px;height:28px;border-radius:50%;border:2px solid var(--line);background:#fff;font-weight:bold;display:flex;align-items:center;justify-content:center;transition:border-color .2s}
+.q button{width:28px;height:28px;border-radius:50%;border:2px solid var(--line);background:#f7ebe6;font-weight:bold;display:flex;align-items:center;justify-content:center;transition:border-color .2s}
 .q button:hover{border-color:var(--acc2)}
 
 .tot{display:flex;justify-content:space-between;font-size:18px;font-weight:800;margin:16px 0;color:var(--ink);padding-top:10px;border-top:2px dashed var(--line)}
@@ -158,7 +158,7 @@ footer a:hover{text-decoration:underline}
 .btn:hover,.hero .btn:hover,#cartBtn:hover{transform:translateY(-2px);box-shadow:inset 0 2px 0 rgba(255,255,255,.45),0 7px 0 rgba(0,0,0,.25),0 14px 20px -4px rgba(0,0,0,.3)}
 .btn:active,.hero .btn:active,#cartBtn:active{transform:translateY(4px);box-shadow:inset 0 2px 0 rgba(255,255,255,.45),0 1px 0 rgba(0,0,0,.25),0 3px 6px -2px rgba(0,0,0,.3)}
 .btn.ghost{background-image:linear-gradient(180deg,rgba(255,255,255,.18),rgba(255,255,255,0));border:2px solid rgba(255,255,255,.35)}
-.chip{border:1px solid var(--line);background-image:linear-gradient(180deg,#fff,#eef3f7);box-shadow:inset 0 2px 0 #fff,0 4px 0 #cdd8e1,0 7px 10px -4px rgba(0,0,0,.18);transition:transform .12s,box-shadow .12s}
+.chip{border:1px solid var(--line);background-image:linear-gradient(180deg,#fbeee9,#eef3f7);box-shadow:inset 0 2px 0 #fff,0 4px 0 #cdd8e1,0 7px 10px -4px rgba(0,0,0,.18);transition:transform .12s,box-shadow .12s}
 .chip:hover{transform:translateY(-1px)}
 .chip:active{transform:translateY(3px);box-shadow:inset 0 2px 0 #fff,0 1px 0 #cdd8e1}
 .chip.on{background-image:linear-gradient(180deg,#3388b8,#1c5b86);border-color:#14456a;box-shadow:inset 0 2px 0 rgba(255,255,255,.35),0 4px 0 #103a58,0 8px 12px -4px rgba(0,0,0,.3)}
@@ -174,6 +174,15 @@ footer a:hover{text-decoration:underline}
 @media (prefers-reduced-motion:reduce){.hero h2 .l{animation:none;opacity:1;transform:none}}
 
 .dcard{transition:transform .2s ease,box-shadow .2s ease}.dcard:hover,.dcard:active{transform:translateY(-5px);box-shadow:0 12px 24px rgba(122,31,61,.25)}
+.adm{display:flex;gap:12px;align-items:flex-start;max-width:1100px;margin:0 auto}
+.anav{position:sticky;top:0;flex:0 0 66px;display:flex;flex-direction:column;gap:4px;padding:10px 6px;border-radius:22px;background:linear-gradient(180deg,#5a1830,#7a1f3d);color:#f6e6e2}
+.ai{position:relative;display:flex;flex-direction:column;align-items:center;gap:2px;padding:9px 2px;border-radius:14px;font-size:10px;cursor:pointer;opacity:.85;text-align:center;transition:background .2s}
+.ai i{font-style:normal;font-size:20px}
+.ai.on{background:#f7ebe6;color:#3a1b22;opacity:1;font-weight:700}
+.ab{position:absolute;top:2px;right:4px;background:#d94a6a;color:#fff;border-radius:99px;font-size:10px;padding:1px 5px}
+.amain{flex:1;min-width:0}
+#abody{padding:12px 12px calc(12px + env(safe-area-inset-bottom,0px))}
+@media(min-width:700px){#abody{padding:24px}.anav{flex-basis:190px;padding:14px 10px}.ai{flex-direction:row;gap:10px;padding:10px 12px;font-size:14px;text-align:left}.ai i{font-size:18px}}
 </style>
 <script src="https://js.paystack.co/v2/inline.js"></script>
 </head>
@@ -406,14 +415,14 @@ onAuthStateChanged(auth,u=>{
 function shrink(file){return new Promise((res,rej)=>{const r=new FileReader();r.onload=()=>{const im=new Image();im.onload=()=>{const k=Math.min(1,700/Math.max(im.width,im.height)),c=document.createElement('canvas');c.width=Math.round(im.width*k);c.height=Math.round(im.height*k);c.getContext('2d').drawImage(im,0,0,c.width,c.height);res(c.toDataURL('image/jpeg',.65))};im.onerror=rej;im.src=r.result};r.onerror=rej;r.readAsDataURL(file)})}
 
 const newCount=()=>orders.filter(o=>!o.status||o.status==='new').length;
-const tabs=()=>`<div style="display:flex;gap:8px;margin:14px 0;flex-wrap:wrap"><button class="o${tab==='dashboard'?' on':''}" data-a="tab" data-v="dashboard">Dashboard</button><button class="o${tab==='products'?' on':''}" data-a="tab" data-v="products">Products</button><button class="o${tab==='orders'?' on':''}" data-a="tab" data-v="orders">Orders ${newCount()?'('+newCount()+')':''}</button><button class="o${tab==='analytics'?' on':''}" data-a="tab" data-v="analytics">Website Visitors</button></div>`;
+const tabs=()=>'';
 function ordersView(){
   const rows=orders.map(o=>{
     const items=(o.items||[]).map(i=>`${i.q} x ${esc(i.n)} (${esc(i.col)}, ${esc(i.size)})`).join('<br>');
     const ph=String(o.phone||'').replace(/\D/g,''),wa=ph.startsWith('0')?'233'+ph.slice(1):ph;
     const d=o.t?new Date(o.t).toLocaleString('en-GB',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'}):'';
     const stat={new:'New',paid:'Paid',delivered:'Delivered'}[o.status]||'New';
-    return `<div style="border:1px solid var(--line);border-radius:12px;padding:14px;margin-bottom:10px;background:#fff"><div style="display:flex;justify-content:space-between;gap:8px"><b>${esc(o.name)}</b><span style="font-size:11px;color:var(--mut)">${d}</span></div><div style="font-size:13px;margin:6px 0">${items}</div><div style="font-weight:800;color:var(--acc)">GH₵${Number(o.total||0).toFixed(2)} <small style="color:var(--mut);font-weight:400">· ${o.method==='paystack'?'Paystack':'WhatsApp'}${o.ref?' · Ref '+esc(o.ref):''}</small></div><div style="font-size:13px;margin:6px 0">${esc(o.phone)}${o.email?' · '+esc(o.email):''}<br>${esc(o.address)}</div><div style="display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin-top:8px"><span class="o on" style="padding:3px 8px;font-size:12px">${stat}</span><button class="o" data-a="ostat" data-id="${o.id}" data-s="paid" style="font-size:12px;padding:4px 10px">Mark Paid</button><button class="o" data-a="ostat" data-id="${o.id}" data-s="delivered" style="font-size:12px;padding:4px 10px">Delivered</button><a class="o" style="text-decoration:none;font-size:12px;padding:4px 10px" href="tel:${esc(o.phone)}">Call</a><a class="o" style="text-decoration:none;font-size:12px;padding:4px 10px" target="_blank" href="https://wa.me/${wa}">WhatsApp</a><button class="o" data-a="odel" data-id="${o.id}" style="color:var(--acc);font-size:12px;padding:4px 10px">Delete</button></div></div>`}).join('');
+    return `<div style="border:1px solid var(--line);border-radius:12px;padding:14px;margin-bottom:10px;background:#f7ebe6"><div style="display:flex;justify-content:space-between;gap:8px"><b>${esc(o.name)}</b><span style="font-size:11px;color:var(--mut)">${d}</span></div><div style="font-size:13px;margin:6px 0">${items}</div><div style="font-weight:800;color:var(--acc)">GH₵${Number(o.total||0).toFixed(2)} <small style="color:var(--mut);font-weight:400">· ${o.method==='paystack'?'Paystack':'WhatsApp'}${o.ref?' · Ref '+esc(o.ref):''}</small></div><div style="font-size:13px;margin:6px 0">${esc(o.phone)}${o.email?' · '+esc(o.email):''}<br>${esc(o.address)}</div><div style="display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin-top:8px"><span class="o on" style="padding:3px 8px;font-size:12px">${stat}</span><button class="o" data-a="ostat" data-id="${o.id}" data-s="paid" style="font-size:12px;padding:4px 10px">Mark Paid</button><button class="o" data-a="ostat" data-id="${o.id}" data-s="delivered" style="font-size:12px;padding:4px 10px">Delivered</button><a class="o" style="text-decoration:none;font-size:12px;padding:4px 10px" href="tel:${esc(o.phone)}">Call</a><a class="o" style="text-decoration:none;font-size:12px;padding:4px 10px" target="_blank" href="https://wa.me/${wa}">WhatsApp</a><button class="o" data-a="odel" data-id="${o.id}" style="color:var(--acc);font-size:12px;padding:4px 10px">Delete</button></div></div>`}).join('');
   return `<button class="x" data-a="close">×</button>${tabs()}<h2>Customer Orders</h2><div style="margin:10px 0"><button class="o" data-a="out">Sign Out</button></div>${rows||'<p style="color:var(--mut)">No orders received yet.</p>'}`;
 }
 function analyticsDateLabel(key,period){
@@ -461,8 +470,8 @@ function buildAnalytics(){
 }
 function analyticsView(){
   const d=analyticsData?buildAnalytics():{},summary=d.summary||{},rows=d.history||[];
-  const card=(label,value)=>`<div style="background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px"><small style="color:var(--mut);display:block">${label}</small><b style="font-size:25px;color:var(--acc2)">${Number(value||0).toLocaleString()}</b></div>`;
-  return `<button class="x" data-a="close">×</button>${tabs()}<h2>Website Visitor Analytics</h2><p style="color:var(--mut);font-size:13px;margin:5px 0 14px">Free visitor tracking stores a random browser ID and visit time in Firestore. Counts are estimates, not verified people.</p><div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin:14px 0">${card("Today",summary.today?.totalVisits)}${card("This week",summary.week?.totalVisits)}${card("This month",summary.month?.totalVisits)}${card("This year",summary.year?.totalVisits)}${card("Recorded visits (up to 5,000)",summary.allTime?.totalVisits)}${card("All-time unique visitors",summary.allTime?.uniqueVisitors)}</div><div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:18px 0 10px"><label style="margin:0">History</label><select id="analytics-period" style="width:auto;margin:0;padding:8px 10px;border:1px solid var(--line);border-radius:9px;background:#fff"><option value="daily" ${analyticsPeriod==='daily'?'selected':''}>Daily · last 30 days</option><option value="weekly" ${analyticsPeriod==='weekly'?'selected':''}>Weekly · last 12 weeks</option><option value="monthly" ${analyticsPeriod==='monthly'?'selected':''}>Monthly · last 12 months</option><option value="yearly" ${analyticsPeriod==='yearly'?'selected':''}>Yearly · last 5 years</option></select><button class="o" data-a="arefresh">Refresh</button></div><div style="background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px;margin-bottom:12px"><b style="display:block;margin-bottom:8px">Total visits over time</b>${analyticsBusy?'<p style="color:var(--mut)">Loading visitor records…</p>':visitorChart(rows,analyticsPeriod)}</div>${analyticsError?`<p style="color:var(--acc);font-size:13px;margin:10px 0">${esc(analyticsError)}</p>`:''}${d.limited?'<p style="font-size:11px;color:var(--mut)">Showing the latest 5,000 visit records to limit Firestore reads. Older records are not included in these totals.</p>':''}<p style="font-size:11px;color:var(--mut);margin-top:12px">Unique visitors are estimated using a random browser ID stored on the visitor’s device. Clearing browser storage or using another device can count the same person as new. Counts can be affected by browser privacy settings and automated traffic.</p><div style="margin-top:14px"><button class="o" data-a="out">Sign Out</button></div>`;
+  const card=(label,value)=>`<div style="background:#f7ebe6;border:1px solid var(--line);border-radius:12px;padding:14px"><small style="color:var(--mut);display:block">${label}</small><b style="font-size:25px;color:var(--acc2)">${Number(value||0).toLocaleString()}</b></div>`;
+  return `<button class="x" data-a="close">×</button>${tabs()}<h2>Website Visitor Analytics</h2><p style="color:var(--mut);font-size:13px;margin:5px 0 14px">Free visitor tracking stores a random browser ID and visit time in Firestore. Counts are estimates, not verified people.</p><div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin:14px 0">${card("Today",summary.today?.totalVisits)}${card("This week",summary.week?.totalVisits)}${card("This month",summary.month?.totalVisits)}${card("This year",summary.year?.totalVisits)}${card("Recorded visits (up to 5,000)",summary.allTime?.totalVisits)}${card("All-time unique visitors",summary.allTime?.uniqueVisitors)}</div><div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:18px 0 10px"><label style="margin:0">History</label><select id="analytics-period" style="width:auto;margin:0;padding:8px 10px;border:1px solid var(--line);border-radius:9px;background:#f7ebe6"><option value="daily" ${analyticsPeriod==='daily'?'selected':''}>Daily · last 30 days</option><option value="weekly" ${analyticsPeriod==='weekly'?'selected':''}>Weekly · last 12 weeks</option><option value="monthly" ${analyticsPeriod==='monthly'?'selected':''}>Monthly · last 12 months</option><option value="yearly" ${analyticsPeriod==='yearly'?'selected':''}>Yearly · last 5 years</option></select><button class="o" data-a="arefresh">Refresh</button></div><div style="background:#f7ebe6;border:1px solid var(--line);border-radius:12px;padding:12px;margin-bottom:12px"><b style="display:block;margin-bottom:8px">Total visits over time</b>${analyticsBusy?'<p style="color:var(--mut)">Loading visitor records…</p>':visitorChart(rows,analyticsPeriod)}</div>${analyticsError?`<p style="color:var(--acc);font-size:13px;margin:10px 0">${esc(analyticsError)}</p>`:''}${d.limited?'<p style="font-size:11px;color:var(--mut)">Showing the latest 5,000 visit records to limit Firestore reads. Older records are not included in these totals.</p>':''}<p style="font-size:11px;color:var(--mut);margin-top:12px">Unique visitors are estimated using a random browser ID stored on the visitor’s device. Clearing browser storage or using another device can count the same person as new. Counts can be affected by browser privacy settings and automated traffic.</p><div style="margin-top:14px"><button class="o" data-a="out">Sign Out</button></div>`;
 }
 function dashView(){
   const amt=o=>Number(o.total)||0,paidSt=o=>o.status==='paid'||o.status==='delivered',waitSt=o=>!o.status||o.status==='new';
@@ -480,11 +489,11 @@ function dashView(){
   const tally={};orders.filter(paidSt).forEach(o=>(o.items||[]).forEach(i=>{tally[i.n]=(tally[i.n]||0)+(Number(i.q)||0)}));
   const top=Object.entries(tally).sort((a,b)=>b[1]-a[1]).slice(0,5);
   const G='background:rgba(255,255,255,.55);border:1px solid rgba(255,255,255,.5);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);color:#3a1b22';
-  const card=(l,v,extra,hot)=>`<div class="dcard" style="border-radius:20px;padding:14px;${hot?'background:linear-gradient(145deg,#7a1f3d,#a33a5a);color:#fff':G}">${extra||''}<div style="font-size:12px;opacity:.75">${l}</div><div style="font-size:23px;font-weight:800;margin-top:8px">${v}</div></div>`;
+  const card=(l,v,extra,hot)=>`<div class="dcard" style="border-radius:20px;padding:14px;${hot?'background:linear-gradient(145deg,#7a1f3d,#a33a5a);color:#fff':G}">${extra||''}<div style="font-size:12px;opacity:.75">${l}</div><div style="font-size:20px;overflow-wrap:anywhere;font-weight:800;margin-top:8px">${v}</div></div>`;
   const btn=n=>`<button data-a="dperiod" data-v="${n}" style="border:0;cursor:pointer;font-size:12px;padding:6px 12px;border-radius:99px;${dashMonths===n?'background:#3a1b22;color:#f3dcd2':'background:rgba(255,255,255,.6);color:#3a1b22'}">${n} months</button>`;
-  return `<button class="x" data-a="close">×</button>${tabs()}<div style="background:linear-gradient(145deg,#f3dcd2,#c99a8a);border-radius:26px;padding:16px;color:#3a1b22"><h2 style="margin:2px 0 2px;font-size:26px">Analytics</h2><p style="font-size:13px;color:#8a6a6e;margin:0 0 14px">How your shop is doing. Revenue counts orders marked Paid or Delivered.</p><div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px">${card('Revenue · 30 days',fmt(rev),chg(rev,revP,1),1)}${card('Orders · 30 days',oc,chg(oc,ocP))}${card('New orders to handle',newCount())}${card('Products in shop',list.length)}</div><div style="${G};border-radius:20px;padding:14px;margin-top:12px"><div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px"><b>Revenue</b><div style="display:flex;gap:6px">${btn(3)}${btn(6)}${btn(12)}</div></div><div style="font-size:12px;color:#8a6a6e;margin-top:6px"><span style="color:#d94a6a">●</span> Paid &nbsp;<span style="color:#15090c">●</span> Awaiting payment</div><div style="display:flex;align-items:flex-end;gap:4px;height:230px;margin-top:10px">${bars}</div></div><div style="${G};border-radius:20px;padding:14px;margin-top:12px"><b>Best sellers</b>${top.length?top.map(t=>`<div style="display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px solid rgba(58,27,34,.12);font-size:14px"><span>${esc(t[0])}</span><b>${t[1]} sold</b></div>`).join(''):'<p style="color:#8a6a6e;font-size:13px;margin-top:8px">Sales will show here once orders are marked Paid or Delivered.</p>'}</div></div><div style="margin-top:14px"><button class="o" data-a="out">Sign Out</button></div>`;
+  return `<button class="x" data-a="close">×</button>${tabs()}<div style="color:#3a1b22"><h2 style="margin:2px 0 2px;font-size:26px">Analytics</h2><p style="font-size:13px;color:#8a6a6e;margin:0 0 14px">How your shop is doing. Revenue counts orders marked Paid or Delivered.</p><div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px">${card('Revenue · 30 days',fmt(rev),chg(rev,revP,1),1)}${card('Orders · 30 days',oc,chg(oc,ocP))}${card('New orders to handle',newCount())}${card('Products in shop',list.length)}</div><div style="${G};border-radius:20px;padding:14px;margin-top:12px"><div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px"><b>Revenue</b><div style="display:flex;gap:6px">${btn(3)}${btn(6)}${btn(12)}</div></div><div style="font-size:12px;color:#8a6a6e;margin-top:6px"><span style="color:#d94a6a">●</span> Paid &nbsp;<span style="color:#15090c">●</span> Awaiting payment</div><div style="display:flex;align-items:flex-end;gap:4px;height:230px;margin-top:10px">${bars}</div></div><div style="${G};border-radius:20px;padding:14px;margin-top:12px"><b>Best sellers</b>${top.length?top.map(t=>`<div style="display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px solid rgba(58,27,34,.12);font-size:14px"><span>${esc(t[0])}</span><b>${t[1]} sold</b></div>`).join(''):'<p style="color:#8a6a6e;font-size:13px;margin-top:8px">Sales will show here once orders are marked Paid or Delivered.</p>'}</div></div><div style="margin-top:14px"><button class="o" data-a="out">Sign Out</button></div>`;
 }
-function renderAdmin(){
+function renderAdminInner(){
   const b=$('abody');if(!$('admin').classList.contains('on'))return;
   if(!user){
     b.innerHTML=`<button class="x" data-a="close">×</button><h2 style="font-size:22px;margin-bottom:6px">Staff Portal Login</h2><p style="color:var(--mut);margin-bottom:16px;font-size:13px">Sign in to manage inventory, customer orders and website visitor analytics.</p><label>Email Address</label><input id="ae" type="email" autocomplete="email"><label>Password</label><input id="ap" type="password" autocomplete="current-password"><p style="color:var(--acc);font-size:12px;margin-bottom:10px">${esc(err)}</p><button class="btn full" data-a="login">Sign In</button>`;return;
@@ -510,11 +519,20 @@ function renderAdmin(){
   b.innerHTML=`<button class="x" data-a="close">×</button>${tabs()}<h2>Manage Inventory</h2><div style="display:flex;gap:8px;margin:14px 0"><button class="btn" data-a="new">+ Add Product</button><button class="o" data-a="out">Sign Out</button></div>${rows||'<p style="color:var(--mut)">No products added yet. Click “+ Add Product” to get started.</p>'}`;
 }
 
+function renderAdmin(){
+  renderAdminInner();
+  const b=$('abody');
+  if(!user||!$('admin').classList.contains('on')){b.style.background='';return}
+  const it=[['dashboard','📊','Dashboard'],['products','👗','Products'],['orders','🧾','Orders'],['analytics','👁️','Visitors']];
+  const nav=it.map(i=>`<a class="ai${tab===i[0]&&view!=='form'?' on':''}" data-a="tab" data-v="${i[0]}"><i>${i[1]}</i><span>${i[2]}</span>${i[0]==='orders'&&newCount()?`<b class="ab">${newCount()}</b>`:''}</a>`).join('');
+  b.innerHTML=`<div class="adm"><aside class="anav">${nav}<a class="ai" data-a="out"><i>🚪</i><span>Sign out</span></a></aside><div class="amain">${b.innerHTML}</div></div>`;
+  b.style.background='linear-gradient(145deg,#f3dcd2,#c99a8a)';
+}
 $('abody').onclick=async e=>{
   const t=e.target.closest('[data-a]');if(!t)return;
   const a=t.dataset.a,id=t.dataset.id,x=list.find(p=>p.id===id);
   if(a==='close'){location.hash='';return}
-  if(a==='tab'){tab=t.dataset.v;renderAdmin();if(tab==='analytics')loadAnalytics();return}
+  if(a==='tab'){tab=t.dataset.v;view='list';editing=null;img=null;renderAdmin();if(tab==='analytics')loadAnalytics();return}
   if(a==='dperiod'){dashMonths=+t.dataset.v;renderAdmin();return}
   if(a==='arefresh'){loadAnalytics();return}
   if(a==='login'){
